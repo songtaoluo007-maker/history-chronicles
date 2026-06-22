@@ -1,0 +1,28 @@
+[
+  {
+    "id": "xia_shang_zhou",
+    "name": "夏商周",
+    "subtitle": "青铜之光——文明的曙光",
+    "period": "BC2070-BC256",
+    "description": "从大禹治水到烽火戏诸侯，见证中华文明从部落联盟走向封建王朝的千年历程。青铜器的冷冽光泽中，闪烁着先民的智慧与信仰。",
+    "themeColor": "#2D5A27",
+    "accentColor": "#8B4513",
+    "bgMusic": "/audio/era_xsz.mp3",
+    "isFree": true,
+    "price": 0,
+    "order": 1
+  },
+  {
+    "id": "qin_han",
+    "name": "秦汉",
+    "subtitle": "天下一统——帝国的崛起",
+    "period": "BC221-AD220",
+    "description": "从秦始皇统一六国到司马迁忍辱著史，见证中华第一个大一统帝国的崛起与辉煌。兵马俑的肃杀中，回荡着千古一帝的雄心。",
+    "themeColor": "#8B0000",
+    "accentColor": "#FFD700",
+    "bgMusic": "/audio/era_qh.mp3",
+    "isFree": false,
+    "price": 6,
+    "order": 2
+  }
+]

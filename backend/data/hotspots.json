@@ -1,0 +1,140 @@
+{
+  "dayu_flood": [
+    {
+      "id": "dayu_npc",
+      "sceneId": "dayu_flood",
+      "type": "npc",
+      "x": 45, "y": 35, "width": 10, "height": 15,
+      "targetId": "dayu",
+      "icon": "👤",
+      "pulseColor": "#FFD700",
+      "label": "大禹"
+    },
+    {
+      "id": "leisi_artifact",
+      "sceneId": "dayu_flood",
+      "type": "artifact",
+      "x": 55, "y": 60, "width": 8, "height": 10,
+      "targetId": "leisi",
+      "icon": "🏺",
+      "pulseColor": "#CD853F",
+      "label": "治水耒耜"
+    },
+    {
+      "id": "flood_event",
+      "sceneId": "dayu_flood",
+      "type": "event",
+      "x": 20, "y": 50, "width": 12, "height": 12,
+      "targetId": null,
+      "icon": "🌊",
+      "pulseColor": "#4169E1",
+      "label": "洪水现场"
+    }
+  ],
+  "shang_tang": [
+    {
+      "id": "daji_npc",
+      "sceneId": "shang_tang",
+      "type": "npc",
+      "x": 30, "y": 40, "width": 10, "height": 15,
+      "targetId": "daji",
+      "icon": "👤",
+      "pulseColor": "#FF69B4",
+      "label": "妲己"
+    },
+    {
+      "id": "wu_wang_npc",
+      "sceneId": "shang_tang",
+      "type": "npc",
+      "x": 60, "y": 35, "width": 10, "height": 15,
+      "targetId": "wu_wang",
+      "icon": "👤",
+      "pulseColor": "#FFD700",
+      "label": "周武王"
+    },
+    {
+      "id": "bronze_jue_artifact",
+      "sceneId": "shang_tang",
+      "type": "artifact",
+      "x": 75, "y": 55, "width": 8, "height": 10,
+      "targetId": "bronze_jue",
+      "icon": "🏺",
+      "pulseColor": "#CD853F",
+      "label": "青铜爵"
+    },
+    {
+      "id": "battle_event",
+      "sceneId": "shang_tang",
+      "type": "event",
+      "x": 45, "y": 50, "width": 12, "height": 12,
+      "targetId": null,
+      "icon": "⚔️",
+      "pulseColor": "#B22222",
+      "label": "鸣条之战"
+    }
+  ],
+  "wu_wang": [
+    {
+      "id": "wu_wang_npc2",
+      "sceneId": "wu_wang",
+      "type": "npc",
+      "x": 40, "y": 30, "width": 10, "height": 15,
+      "targetId": "wu_wang",
+      "icon": "👤",
+      "pulseColor": "#FFD700",
+      "label": "周武王"
+    },
+    {
+      "id": "li_gui_artifact",
+      "sceneId": "wu_wang",
+      "type": "artifact",
+      "x": 65, "y": 60, "width": 8, "height": 10,
+      "targetId": "li_gui",
+      "icon": "🏺",
+      "pulseColor": "#FFD700",
+      "label": "利簋"
+    },
+    {
+      "id": "muye_event",
+      "sceneId": "wu_wang",
+      "type": "event",
+      "x": 30, "y": 55, "width": 12, "height": 12,
+      "targetId": null,
+      "icon": "🔥",
+      "pulseColor": "#FF4500",
+      "label": "牧野之战"
+    }
+  ],
+  "fenghuo": [
+    {
+      "id": "zhou_you_npc",
+      "sceneId": "fenghuo",
+      "type": "npc",
+      "x": 50, "y": 35, "width": 10, "height": 15,
+      "targetId": "zhou_you",
+      "icon": "👤",
+      "pulseColor": "#8B0000",
+      "label": "周幽王"
+    },
+    {
+      "id": "beacon_brick_artifact",
+      "sceneId": "fenghuo",
+      "type": "artifact",
+      "x": 35, "y": 55, "width": 8, "height": 10,
+      "targetId": "beacon_brick",
+      "icon": "🏺",
+      "pulseColor": "#CD853F",
+      "label": "烽火台残砖"
+    },
+    {
+      "id": "beacon_event",
+      "sceneId": "fenghuo",
+      "type": "event",
+      "x": 55, "y": 45, "width": 12, "height": 12,
+      "targetId": null,
+      "icon": "🔥",
+      "pulseColor": "#FF6347",
+      "label": "烽火台"
+    }
+  ]
+}

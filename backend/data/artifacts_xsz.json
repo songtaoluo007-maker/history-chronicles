@@ -1,0 +1,46 @@
+[
+  {
+    "id": "leisi",
+    "name": "治水耒耜",
+    "eraId": "xia_shang_zhou",
+    "sceneId": "dayu_flood",
+    "rarity": "common",
+    "description": "大禹治水时使用的农具，形似今日的锹，木质柄身，石质刃口。十三年间，这把耒耜凿开龙门，疏通九河，立下不世之功。",
+    "historicalContext": "耒耜是上古时期的主要农具，也是治水的重要工具。大禹改堵塞为疏导，耒耜成为开山凿石的关键工具。",
+    "relationToEvent": "大禹手持此耒耜，站在龙门山悬崖之上，奋力劈下——龙门山裂开，黄河水奔腾东去。",
+    "image": "/artifacts/leisi.svg"
+  },
+  {
+    "id": "bronze_jue",
+    "name": "青铜爵",
+    "eraId": "xia_shang_zhou",
+    "sceneId": "shang_tang",
+    "rarity": "rare",
+    "description": "商汤灭夏后使用的青铜酒器，三足两柱，流尾分明。爵身铸有铭文，记载鸣条之战的胜利。",
+    "historicalContext": "青铜爵是商代最重要的礼器之一，用于祭祀和宴饮。商朝青铜工艺达到巅峰，青铜爵是其中的代表。",
+    "relationToEvent": "鸣条之战后，商汤以此爵盛酒，祭告天地，宣告夏朝灭亡，商朝建立。",
+    "image": "/artifacts/bronze_jue.svg"
+  },
+  {
+    "id": "li_gui",
+    "name": "利簋",
+    "eraId": "xia_shang_zhou",
+    "sceneId": "wu_wang",
+    "rarity": "legendary",
+    "description": "周武王伐商后，利（一位参与牧野之战的官员）铸造的青铜簋。簋内铭文记载：'武王征商，唯甲子朝，岁鼎，克昏夙有商。'",
+    "historicalContext": "利簋是现存最早记载武王伐商的文物，现藏中国国家博物馆。铭文证实了牧野之战的时间和结果。",
+    "relationToEvent": "铭文'武王征商，唯甲子朝'——那个甲子日的清晨，牧野之战，周武王击败商纣王。",
+    "image": "/artifacts/li_gui.svg"
+  },
+  {
+    "id": "beacon_brick",
+    "name": "烽火台残砖",
+    "eraId": "xia_shang_zhou",
+    "sceneId": "fenghuo",
+    "rarity": "common",
+    "description": "骊山烽火台的残砖，砖面烟熏痕迹犹在。这方残砖，见证了一个王朝的覆灭，和一个关于信任的永恒教训。",
+    "historicalContext": "烽火台是西周的军事预警系统，点燃烽火表示有敌入侵，诸侯需率兵勤王。周幽王戏弄烽火，导致系统失效。",
+    "relationToEvent": "犬戎来犯时，周幽王点燃烽火，诸侯不再响应。这座烽火台，成为西周灭亡的见证。",
+    "image": "/artifacts/beacon_brick.svg"
+  }
+]
